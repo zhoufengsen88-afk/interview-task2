@@ -1,0 +1,11 @@
+{
+  "name": "customer-service-schema-extractor",
+  "version": "1.0.0",
+  "description": "Rule-based mock extractor for customer-service conversation schema data.",
+  "main": "extract_schema.js",
+  "scripts": {
+    "extract": "node extract_schema.js",
+    "extract:custom": "node extract_schema.js --input task2_conversations.json --output outputs/extracted_conversations.json"
+  },
+  "license": "UNLICENSED"
+}

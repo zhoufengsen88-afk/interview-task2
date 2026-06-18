@@ -1,0 +1,1479 @@
+{
+  "schema_version": "1.0.0",
+  "source_file": "task2_conversations.json",
+  "record_count": 25,
+  "records": [
+    {
+      "conversation_id": "conv_01",
+      "channel": "在线",
+      "agent": "小王",
+      "turn_count": 5,
+      "user_turn_count": 3,
+      "primary_intent": "refund_return",
+      "primary_intent_label": "退货/退款",
+      "issue_categories": [
+        "refund_return",
+        "product_quality"
+      ],
+      "issue_items": [
+        {
+          "category": "refund_return",
+          "category_label": "退货/退款",
+          "related_order_ids": [],
+          "related_objects": [
+            "蓝牙耳机"
+          ],
+          "status": "resolved"
+        },
+        {
+          "category": "product_quality",
+          "category_label": "商品质量",
+          "related_order_ids": [],
+          "related_objects": [
+            "蓝牙耳机"
+          ],
+          "status": "resolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈退货/退款、商品质量问题：我三天前买的蓝牙耳机，今天发现左耳没声音，能退款吗？；客服已发起退款申请。",
+      "resolution_status": "resolved",
+      "resolution_summary": "发起退款申请；提供查询结果。",
+      "actions_taken": [
+        "发起退款申请",
+        "提供查询结果"
+      ],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": false
+      },
+      "user_sentiment_initial": "neutral",
+      "user_sentiment_final": "positive",
+      "urgency": "medium",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [
+          "蓝牙耳机"
+        ],
+        "phone_provided": true,
+        "address_provided": false
+      },
+      "quality_flags": [
+        "multiple_issues",
+        "topic_switch"
+      ],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_02",
+      "channel": "在线",
+      "agent": "小李",
+      "turn_count": 5,
+      "user_turn_count": 3,
+      "primary_intent": "logistics",
+      "primary_intent_label": "物流/配送",
+      "issue_categories": [
+        "logistics"
+      ],
+      "issue_items": [
+        {
+          "category": "logistics",
+          "category_label": "物流/配送",
+          "related_order_ids": [],
+          "related_objects": [],
+          "status": "pending_follow_up"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈物流/配送问题：快递显示已签收但我没收到啊；客服已联系快递公司核实。",
+      "resolution_status": "pending_follow_up",
+      "resolution_summary": "客服已给出方案或提交处理，仍需等待物流、银行、补货、产品/品控等后续结果。",
+      "actions_taken": [
+        "联系快递公司核实"
+      ],
+      "follow_up_required": true,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": false
+      },
+      "user_sentiment_initial": "neutral",
+      "user_sentiment_final": "neutral",
+      "urgency": "medium",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_03",
+      "channel": "在线",
+      "agent": "小王",
+      "turn_count": 4,
+      "user_turn_count": 2,
+      "primary_intent": "coupon_promotion",
+      "primary_intent_label": "优惠券/活动",
+      "issue_categories": [
+        "coupon_promotion"
+      ],
+      "issue_items": [
+        {
+          "category": "coupon_promotion",
+          "category_label": "优惠券/活动",
+          "related_order_ids": [],
+          "related_objects": [
+            "衣服"
+          ],
+          "status": "resolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈优惠券/活动问题：为什么我的50元优惠券用不了；客服已说明规则/政策。",
+      "resolution_status": "resolved",
+      "resolution_summary": "说明规则/政策。",
+      "actions_taken": [
+        "说明规则/政策"
+      ],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": false
+      },
+      "user_sentiment_initial": "neutral",
+      "user_sentiment_final": "neutral",
+      "urgency": "low",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [
+          "衣服"
+        ],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_04",
+      "channel": "电话",
+      "agent": "小张",
+      "turn_count": 6,
+      "user_turn_count": 3,
+      "primary_intent": "account_security",
+      "primary_intent_label": "账号安全",
+      "issue_categories": [
+        "account_security"
+      ],
+      "issue_items": [
+        {
+          "category": "account_security",
+          "category_label": "账号安全",
+          "related_order_ids": [],
+          "related_objects": [],
+          "status": "resolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈账号安全问题：我收到短信说账号异地登录了，是真的吗？我好害怕；客服已提供查询结果。",
+      "resolution_status": "resolved",
+      "resolution_summary": "提供查询结果；记录并反馈。",
+      "actions_taken": [
+        "提供查询结果",
+        "记录并反馈"
+      ],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": false
+      },
+      "user_sentiment_initial": "negative",
+      "user_sentiment_final": "positive",
+      "urgency": "high",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [],
+        "phone_provided": true,
+        "address_provided": false
+      },
+      "quality_flags": [],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_05",
+      "channel": "在线",
+      "agent": "小李",
+      "turn_count": 5,
+      "user_turn_count": 3,
+      "primary_intent": "product_quality",
+      "primary_intent_label": "商品质量",
+      "issue_categories": [
+        "product_quality",
+        "coupon_promotion",
+        "service_complaint"
+      ],
+      "issue_items": [
+        {
+          "category": "product_quality",
+          "category_label": "商品质量",
+          "related_order_ids": [],
+          "related_objects": [
+            "手机壳"
+          ],
+          "status": "resolved"
+        },
+        {
+          "category": "coupon_promotion",
+          "category_label": "优惠券/活动",
+          "related_order_ids": [],
+          "related_objects": [
+            "手机壳"
+          ],
+          "status": "resolved"
+        },
+        {
+          "category": "service_complaint",
+          "category_label": "服务投诉",
+          "related_order_ids": [],
+          "related_objects": [
+            "手机壳"
+          ],
+          "status": "resolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈商品质量、优惠券/活动、服务投诉问题：你们什么破服务！！等了20分钟都没人理我！！我要投诉！！！；客服已安排补发/换新。",
+      "resolution_status": "resolved",
+      "resolution_summary": "安排补发/换新。",
+      "actions_taken": [
+        "安排补发/换新"
+      ],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": true,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": true
+      },
+      "user_sentiment_initial": "angry_or_anxious",
+      "user_sentiment_final": "positive",
+      "urgency": "high",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [
+          "手机壳"
+        ],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [
+        "multiple_issues",
+        "negative_service_experience",
+        "topic_switch"
+      ],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_06",
+      "channel": "在线",
+      "agent": "小王",
+      "turn_count": 4,
+      "user_turn_count": 2,
+      "primary_intent": "refund_return",
+      "primary_intent_label": "退货/退款",
+      "issue_categories": [
+        "refund_return",
+        "logistics"
+      ],
+      "issue_items": [
+        {
+          "category": "refund_return",
+          "category_label": "退货/退款",
+          "related_order_ids": [
+            "DD20240301-5523",
+            "DD20240305-8812"
+          ],
+          "related_objects": [],
+          "status": "resolved"
+        },
+        {
+          "category": "logistics",
+          "category_label": "物流/配送",
+          "related_order_ids": [
+            "DD20240301-5523",
+            "DD20240305-8812"
+          ],
+          "related_objects": [],
+          "status": "resolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈退货/退款、物流/配送问题：我想问一下这个退货的事情，对了我那个快递到了没；客服已发送地址/短信通知。",
+      "resolution_status": "resolved",
+      "resolution_summary": "发送地址/短信通知。",
+      "actions_taken": [
+        "发送地址/短信通知"
+      ],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": false
+      },
+      "user_sentiment_initial": "neutral",
+      "user_sentiment_final": "neutral",
+      "urgency": "medium",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [
+          "DD20240301-5523",
+          "DD20240305-8812"
+        ],
+        "products": [],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [
+        "multiple_issues",
+        "topic_switch"
+      ],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_07",
+      "channel": "在线",
+      "agent": "小张",
+      "turn_count": 4,
+      "user_turn_count": 2,
+      "primary_intent": "refund_return",
+      "primary_intent_label": "退货/退款",
+      "issue_categories": [
+        "refund_return"
+      ],
+      "issue_items": [
+        {
+          "category": "refund_return",
+          "category_label": "退货/退款",
+          "related_order_ids": [],
+          "related_objects": [
+            "杯子",
+            "碗"
+          ],
+          "status": "resolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈退货/退款问题：我要退的这个订单里有两个东西，我只想退其中一个行不行；客服已提交退货/换货申请。",
+      "resolution_status": "resolved",
+      "resolution_summary": "提交退货/换货申请。",
+      "actions_taken": [
+        "提交退货/换货申请"
+      ],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": false
+      },
+      "user_sentiment_initial": "neutral",
+      "user_sentiment_final": "neutral",
+      "urgency": "low",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [
+          "杯子",
+          "碗"
+        ],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_08",
+      "channel": "在线",
+      "agent": "小李",
+      "turn_count": 3,
+      "user_turn_count": 2,
+      "primary_intent": "product_consultation",
+      "primary_intent_label": "商品咨询",
+      "issue_categories": [
+        "product_consultation"
+      ],
+      "issue_items": [
+        {
+          "category": "product_consultation",
+          "category_label": "商品咨询",
+          "related_order_ids": [],
+          "related_objects": [
+            "充电宝"
+          ],
+          "status": "resolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈商品咨询问题：这个充电宝能带上飞机吗；客服已说明规则/政策。",
+      "resolution_status": "resolved",
+      "resolution_summary": "说明规则/政策。",
+      "actions_taken": [
+        "说明规则/政策"
+      ],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": false
+      },
+      "user_sentiment_initial": "neutral",
+      "user_sentiment_final": "positive",
+      "urgency": "low",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [
+          "充电宝"
+        ],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_09",
+      "channel": "电话",
+      "agent": "小王",
+      "turn_count": 6,
+      "user_turn_count": 3,
+      "primary_intent": "refund_return",
+      "primary_intent_label": "退货/退款",
+      "issue_categories": [
+        "refund_return",
+        "product_quality",
+        "service_complaint"
+      ],
+      "issue_items": [
+        {
+          "category": "refund_return",
+          "category_label": "退货/退款",
+          "related_order_ids": [],
+          "related_objects": [],
+          "status": "resolved"
+        },
+        {
+          "category": "product_quality",
+          "category_label": "商品质量",
+          "related_order_ids": [],
+          "related_objects": [],
+          "status": "resolved"
+        },
+        {
+          "category": "service_complaint",
+          "category_label": "服务投诉",
+          "related_order_ids": [],
+          "related_objects": [],
+          "status": "resolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈退货/退款、商品质量、服务投诉问题：你们那个什么智能客服简直是智障！问了三遍都答非所问！浪费我时间！；客服已说明规则/政策。",
+      "resolution_status": "resolved",
+      "resolution_summary": "说明规则/政策；发送地址/短信通知。",
+      "actions_taken": [
+        "说明规则/政策",
+        "发送地址/短信通知"
+      ],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": true,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": true
+      },
+      "user_sentiment_initial": "angry_or_anxious",
+      "user_sentiment_final": "neutral",
+      "urgency": "medium",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [
+        "multiple_issues",
+        "negative_service_experience",
+        "topic_switch"
+      ],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_10",
+      "channel": "在线",
+      "agent": "小张",
+      "turn_count": 4,
+      "user_turn_count": 2,
+      "primary_intent": "general_greeting",
+      "primary_intent_label": "寒暄/无明确诉求",
+      "issue_categories": [
+        "general_greeting"
+      ],
+      "issue_items": [
+        {
+          "category": "general_greeting",
+          "category_label": "寒暄/无明确诉求",
+          "related_order_ids": [],
+          "related_objects": [],
+          "status": "no_action_needed"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈寒暄/无明确诉求问题：你好。",
+      "resolution_status": "no_action_needed",
+      "resolution_summary": "用户未提出明确业务诉求，客服保持在线等待。",
+      "actions_taken": [],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": false
+      },
+      "user_sentiment_initial": "neutral",
+      "user_sentiment_final": "neutral",
+      "urgency": "low",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_11",
+      "channel": "在线",
+      "agent": "小李",
+      "turn_count": 6,
+      "user_turn_count": 3,
+      "primary_intent": "refund_return",
+      "primary_intent_label": "退货/退款",
+      "issue_categories": [
+        "refund_return"
+      ],
+      "issue_items": [
+        {
+          "category": "refund_return",
+          "category_label": "退货/退款",
+          "related_order_ids": [],
+          "related_objects": [
+            "衣服"
+          ],
+          "status": "resolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈退货/退款问题：我那个退款怎么还没到啊 都等了五天了；客服已提供查询结果。",
+      "resolution_status": "resolved",
+      "resolution_summary": "提供查询结果。",
+      "actions_taken": [
+        "提供查询结果"
+      ],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": false
+      },
+      "user_sentiment_initial": "neutral",
+      "user_sentiment_final": "positive",
+      "urgency": "high",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [
+          "衣服"
+        ],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_12",
+      "channel": "在线",
+      "agent": "小王",
+      "turn_count": 5,
+      "user_turn_count": 3,
+      "primary_intent": "product_consultation",
+      "primary_intent_label": "商品咨询",
+      "issue_categories": [
+        "product_consultation"
+      ],
+      "issue_items": [
+        {
+          "category": "product_consultation",
+          "category_label": "商品咨询",
+          "related_order_ids": [],
+          "related_objects": [
+            "手机"
+          ],
+          "status": "unresolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈商品咨询问题：能不能帮我看看这款手机和那款手机哪个好。",
+      "resolution_status": "unresolved",
+      "resolution_summary": "用户放弃继续咨询或转向其他渠道，问题未在本轮解决。",
+      "actions_taken": [],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": true
+      },
+      "user_sentiment_initial": "neutral",
+      "user_sentiment_final": "neutral",
+      "urgency": "low",
+      "information_completeness": "incomplete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [
+          "手机"
+        ],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_13",
+      "channel": "电话",
+      "agent": "小张",
+      "turn_count": 8,
+      "user_turn_count": 4,
+      "primary_intent": "refund_return",
+      "primary_intent_label": "退货/退款",
+      "issue_categories": [
+        "refund_return",
+        "exchange",
+        "product_quality"
+      ],
+      "issue_items": [
+        {
+          "category": "refund_return",
+          "category_label": "退货/退款",
+          "related_order_ids": [],
+          "related_objects": [
+            "扫地机器人"
+          ],
+          "status": "resolved"
+        },
+        {
+          "category": "exchange",
+          "category_label": "换货/换新",
+          "related_order_ids": [],
+          "related_objects": [
+            "扫地机器人"
+          ],
+          "status": "resolved"
+        },
+        {
+          "category": "product_quality",
+          "category_label": "商品质量",
+          "related_order_ids": [],
+          "related_objects": [
+            "扫地机器人"
+          ],
+          "status": "resolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈退货/退款、换货/换新、商品质量问题：我买了个扫地机器人 用了两周就不工作了 你们是不是卖假货；客服已安排补发/换新。",
+      "resolution_status": "resolved",
+      "resolution_summary": "安排补发/换新；发送地址/短信通知。",
+      "actions_taken": [
+        "安排补发/换新",
+        "发送地址/短信通知"
+      ],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": true
+      },
+      "user_sentiment_initial": "angry_or_anxious",
+      "user_sentiment_final": "neutral",
+      "urgency": "medium",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [
+          "扫地机器人"
+        ],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [
+        "multiple_issues",
+        "topic_switch"
+      ],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_14",
+      "channel": "在线",
+      "agent": "小李",
+      "turn_count": 6,
+      "user_turn_count": 3,
+      "primary_intent": "logistics",
+      "primary_intent_label": "物流/配送",
+      "issue_categories": [
+        "logistics"
+      ],
+      "issue_items": [
+        {
+          "category": "logistics",
+          "category_label": "物流/配送",
+          "related_order_ids": [
+            "DD20240310-2245"
+          ],
+          "related_objects": [
+            "包"
+          ],
+          "status": "resolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈物流/配送问题：快递能改派送地址吗 我搬家了；客服已提交物流改址/重派申请。",
+      "resolution_status": "resolved",
+      "resolution_summary": "提交物流改址/重派申请。",
+      "actions_taken": [
+        "提交物流改址/重派申请"
+      ],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": false
+      },
+      "user_sentiment_initial": "neutral",
+      "user_sentiment_final": "neutral",
+      "urgency": "medium",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [
+          "DD20240310-2245"
+        ],
+        "products": [
+          "包"
+        ],
+        "phone_provided": false,
+        "address_provided": true
+      },
+      "quality_flags": [],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_15",
+      "channel": "在线",
+      "agent": "小王",
+      "turn_count": 6,
+      "user_turn_count": 3,
+      "primary_intent": "refund_return",
+      "primary_intent_label": "退货/退款",
+      "issue_categories": [
+        "refund_return"
+      ],
+      "issue_items": [
+        {
+          "category": "refund_return",
+          "category_label": "退货/退款",
+          "related_order_ids": [],
+          "related_objects": [],
+          "status": "resolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈退货/退款问题：你们这个退货流程也太复杂了吧 搞半天都不知道怎么操作 能不能简化一下；客服已提交退货/换货申请。",
+      "resolution_status": "resolved",
+      "resolution_summary": "提交退货/换货申请；发送地址/短信通知。",
+      "actions_taken": [
+        "提交退货/换货申请",
+        "发送地址/短信通知"
+      ],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": false
+      },
+      "user_sentiment_initial": "negative",
+      "user_sentiment_final": "positive",
+      "urgency": "low",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_16",
+      "channel": "在线",
+      "agent": "小张",
+      "turn_count": 4,
+      "user_turn_count": 2,
+      "primary_intent": "refund_return",
+      "primary_intent_label": "退货/退款",
+      "issue_categories": [
+        "refund_return"
+      ],
+      "issue_items": [
+        {
+          "category": "refund_return",
+          "category_label": "退货/退款",
+          "related_order_ids": [
+            "DD20240228-3341"
+          ],
+          "related_objects": [],
+          "status": "transferred"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈退货/退款问题：我这个问题你说了半天也没解决 给我转人工客服；客服已转接人工客服。",
+      "resolution_status": "transferred",
+      "resolution_summary": "已转接人工客服，原问题仍需后续处理。",
+      "actions_taken": [
+        "转接人工客服"
+      ],
+      "follow_up_required": true,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": true,
+        "needs_supervisor_attention": true
+      },
+      "user_sentiment_initial": "neutral",
+      "user_sentiment_final": "neutral",
+      "urgency": "low",
+      "information_completeness": "incomplete",
+      "extracted_entities": {
+        "order_ids": [
+          "DD20240228-3341"
+        ],
+        "products": [],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [
+        "human_transfer"
+      ],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_17",
+      "channel": "电话",
+      "agent": "小李",
+      "turn_count": 6,
+      "user_turn_count": 3,
+      "primary_intent": "inventory_availability",
+      "primary_intent_label": "库存/补货",
+      "issue_categories": [
+        "inventory_availability"
+      ],
+      "issue_items": [
+        {
+          "category": "inventory_availability",
+          "category_label": "库存/补货",
+          "related_order_ids": [],
+          "related_objects": [
+            "黑色的真皮双肩包",
+            "包"
+          ],
+          "status": "pending_follow_up"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈库存/补货问题：我要买的那个包你们啥时候补货啊 等了好久了；客服已提供查询结果。",
+      "resolution_status": "pending_follow_up",
+      "resolution_summary": "客服已给出方案或提交处理，仍需等待物流、银行、补货、产品/品控等后续结果。",
+      "actions_taken": [
+        "提供查询结果",
+        "发送地址/短信通知"
+      ],
+      "follow_up_required": true,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": false
+      },
+      "user_sentiment_initial": "neutral",
+      "user_sentiment_final": "neutral",
+      "urgency": "high",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [
+          "黑色的真皮双肩包",
+          "包"
+        ],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_18",
+      "channel": "在线",
+      "agent": "小王",
+      "turn_count": 7,
+      "user_turn_count": 4,
+      "primary_intent": "refund_return",
+      "primary_intent_label": "退货/退款",
+      "issue_categories": [
+        "refund_return",
+        "exchange"
+      ],
+      "issue_items": [
+        {
+          "category": "refund_return",
+          "category_label": "退货/退款",
+          "related_order_ids": [],
+          "related_objects": [
+            "白色T恤",
+            "蓝色衬衫",
+            "衣服"
+          ],
+          "status": "resolved"
+        },
+        {
+          "category": "exchange",
+          "category_label": "换货/换新",
+          "related_order_ids": [],
+          "related_objects": [
+            "白色T恤",
+            "蓝色衬衫",
+            "衣服"
+          ],
+          "status": "resolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈退货/退款、换货/换新问题：我买了两件衣服 一件大了 一件小了 想换尺码；客服已提交退货/换货申请。",
+      "resolution_status": "resolved",
+      "resolution_summary": "提交退货/换货申请；说明规则/政策；发送地址/短信通知。",
+      "actions_taken": [
+        "提交退货/换货申请",
+        "说明规则/政策",
+        "发送地址/短信通知"
+      ],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": false
+      },
+      "user_sentiment_initial": "neutral",
+      "user_sentiment_final": "neutral",
+      "urgency": "low",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [
+          "白色T恤",
+          "蓝色衬衫",
+          "衣服"
+        ],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [
+        "multiple_issues",
+        "topic_switch"
+      ],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_19",
+      "channel": "在线",
+      "agent": "小张",
+      "turn_count": 5,
+      "user_turn_count": 3,
+      "primary_intent": "order_cancel",
+      "primary_intent_label": "取消订单",
+      "issue_categories": [
+        "order_cancel",
+        "refund_return",
+        "logistics"
+      ],
+      "issue_items": [
+        {
+          "category": "order_cancel",
+          "category_label": "取消订单",
+          "related_order_ids": [
+            "DD20240312-7789"
+          ],
+          "related_objects": [],
+          "status": "resolved"
+        },
+        {
+          "category": "refund_return",
+          "category_label": "退货/退款",
+          "related_order_ids": [
+            "DD20240312-7789"
+          ],
+          "related_objects": [],
+          "status": "resolved"
+        },
+        {
+          "category": "logistics",
+          "category_label": "物流/配送",
+          "related_order_ids": [
+            "DD20240312-7789"
+          ],
+          "related_objects": [],
+          "status": "resolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈取消订单、退货/退款、物流/配送问题：我刚下单还没发货 能取消吗；客服已取消订单。",
+      "resolution_status": "resolved",
+      "resolution_summary": "取消订单。",
+      "actions_taken": [
+        "取消订单"
+      ],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": false
+      },
+      "user_sentiment_initial": "neutral",
+      "user_sentiment_final": "positive",
+      "urgency": "medium",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [
+          "DD20240312-7789"
+        ],
+        "products": [],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [
+        "multiple_issues",
+        "topic_switch"
+      ],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_20",
+      "channel": "电话",
+      "agent": "小李",
+      "turn_count": 6,
+      "user_turn_count": 3,
+      "primary_intent": "refund_return",
+      "primary_intent_label": "退货/退款",
+      "issue_categories": [
+        "refund_return",
+        "product_quality",
+        "coupon_promotion"
+      ],
+      "issue_items": [
+        {
+          "category": "refund_return",
+          "category_label": "退货/退款",
+          "related_order_ids": [],
+          "related_objects": [],
+          "status": "pending_follow_up"
+        },
+        {
+          "category": "product_quality",
+          "category_label": "商品质量",
+          "related_order_ids": [],
+          "related_objects": [],
+          "status": "pending_follow_up"
+        },
+        {
+          "category": "coupon_promotion",
+          "category_label": "优惠券/活动",
+          "related_order_ids": [],
+          "related_objects": [],
+          "status": "pending_follow_up"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈退货/退款、商品质量、优惠券/活动问题：我上次买的东西收到是坏的 跟你们说了半天最后给退了 但是这次的又是坏的 你们品控是不是有问题；客服已发起退款申请。",
+      "resolution_status": "pending_follow_up",
+      "resolution_summary": "客服已给出方案或提交处理，仍需等待物流、银行、补货、产品/品控等后续结果。",
+      "actions_taken": [
+        "发起退款申请",
+        "发送地址/短信通知",
+        "记录并反馈"
+      ],
+      "follow_up_required": true,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": true
+      },
+      "user_sentiment_initial": "angry_or_anxious",
+      "user_sentiment_final": "positive",
+      "urgency": "medium",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [
+        "multiple_issues",
+        "topic_switch"
+      ],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_21",
+      "channel": "在线",
+      "agent": "小王",
+      "turn_count": 6,
+      "user_turn_count": 3,
+      "primary_intent": "product_consultation",
+      "primary_intent_label": "商品咨询",
+      "issue_categories": [
+        "product_consultation"
+      ],
+      "issue_items": [
+        {
+          "category": "product_consultation",
+          "category_label": "商品咨询",
+          "related_order_ids": [],
+          "related_objects": [
+            "面膜"
+          ],
+          "status": "pending_follow_up"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈商品咨询问题：这个面膜的成分表能发给我看看吗 我皮肤比较敏感；客服已提供查询结果。",
+      "resolution_status": "pending_follow_up",
+      "resolution_summary": "客服已给出方案或提交处理，仍需等待物流、银行、补货、产品/品控等后续结果。",
+      "actions_taken": [
+        "提供查询结果"
+      ],
+      "follow_up_required": true,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": false
+      },
+      "user_sentiment_initial": "neutral",
+      "user_sentiment_final": "neutral",
+      "urgency": "low",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [
+          "面膜"
+        ],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_22",
+      "channel": "在线",
+      "agent": "小张",
+      "turn_count": 5,
+      "user_turn_count": 3,
+      "primary_intent": "logistics",
+      "primary_intent_label": "物流/配送",
+      "issue_categories": [
+        "logistics"
+      ],
+      "issue_items": [
+        {
+          "category": "logistics",
+          "category_label": "物流/配送",
+          "related_order_ids": [],
+          "related_objects": [],
+          "status": "pending_follow_up"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈物流/配送问题：快递到了但是放错快递柜了 我取不出来啊；客服已提交物流改址/重派申请。",
+      "resolution_status": "pending_follow_up",
+      "resolution_summary": "客服已给出方案或提交处理，仍需等待物流、银行、补货、产品/品控等后续结果。",
+      "actions_taken": [
+        "提交物流改址/重派申请"
+      ],
+      "follow_up_required": true,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": false
+      },
+      "user_sentiment_initial": "negative",
+      "user_sentiment_final": "positive",
+      "urgency": "high",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_23",
+      "channel": "电话",
+      "agent": "小李",
+      "turn_count": 4,
+      "user_turn_count": 2,
+      "primary_intent": "product_consultation",
+      "primary_intent_label": "商品咨询",
+      "issue_categories": [
+        "product_consultation",
+        "feature_feedback"
+      ],
+      "issue_items": [
+        {
+          "category": "product_consultation",
+          "category_label": "商品咨询",
+          "related_order_ids": [],
+          "related_objects": [],
+          "status": "resolved"
+        },
+        {
+          "category": "feature_feedback",
+          "category_label": "产品建议",
+          "related_order_ids": [],
+          "related_objects": [],
+          "status": "resolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈商品咨询、产品建议问题：我给你们提个建议 你们能不能加个功能就是下单之前能先看看实物视频 光看图片有时候不太准；客服已记录并反馈。",
+      "resolution_status": "resolved",
+      "resolution_summary": "记录并反馈。",
+      "actions_taken": [
+        "记录并反馈"
+      ],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": false,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": false
+      },
+      "user_sentiment_initial": "neutral",
+      "user_sentiment_final": "negative",
+      "urgency": "low",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [
+        "multiple_issues",
+        "topic_switch"
+      ],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_24",
+      "channel": "在线",
+      "agent": "小王",
+      "turn_count": 4,
+      "user_turn_count": 2,
+      "primary_intent": "inventory_availability",
+      "primary_intent_label": "库存/补货",
+      "issue_categories": [
+        "inventory_availability",
+        "product_consultation",
+        "service_complaint"
+      ],
+      "issue_items": [
+        {
+          "category": "inventory_availability",
+          "category_label": "库存/补货",
+          "related_order_ids": [],
+          "related_objects": [
+            "蓝牙耳机"
+          ],
+          "status": "resolved"
+        },
+        {
+          "category": "product_consultation",
+          "category_label": "商品咨询",
+          "related_order_ids": [],
+          "related_objects": [
+            "蓝牙耳机"
+          ],
+          "status": "resolved"
+        },
+        {
+          "category": "service_complaint",
+          "category_label": "服务投诉",
+          "related_order_ids": [],
+          "related_objects": [
+            "蓝牙耳机"
+          ],
+          "status": "resolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈库存/补货、商品咨询、服务投诉问题：我刚才问的问题你们怎么不回了；客服已提供查询结果。",
+      "resolution_status": "resolved",
+      "resolution_summary": "提供查询结果。",
+      "actions_taken": [
+        "提供查询结果"
+      ],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": true,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": true
+      },
+      "user_sentiment_initial": "negative",
+      "user_sentiment_final": "neutral",
+      "urgency": "medium",
+      "information_completeness": "complete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [
+          "蓝牙耳机"
+        ],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [
+        "multiple_issues",
+        "negative_service_experience",
+        "topic_switch"
+      ],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "conversation_id": "conv_25",
+      "channel": "在线",
+      "agent": "小张",
+      "turn_count": 4,
+      "user_turn_count": 2,
+      "primary_intent": "service_complaint",
+      "primary_intent_label": "服务投诉",
+      "issue_categories": [
+        "service_complaint"
+      ],
+      "issue_items": [
+        {
+          "category": "service_complaint",
+          "category_label": "服务投诉",
+          "related_order_ids": [],
+          "related_objects": [],
+          "status": "unresolved"
+        }
+      ],
+      "user_issue_summary": "用户咨询/反馈服务投诉问题：你们能不能搞快点 我等了半天了 就一个简单问题。",
+      "resolution_status": "unresolved",
+      "resolution_summary": "用户放弃继续咨询或转向其他渠道，问题未在本轮解决。",
+      "actions_taken": [],
+      "follow_up_required": false,
+      "escalation": {
+        "complaint_detected": true,
+        "transferred_to_human": false,
+        "needs_supervisor_attention": true
+      },
+      "user_sentiment_initial": "angry_or_anxious",
+      "user_sentiment_final": "neutral",
+      "urgency": "high",
+      "information_completeness": "incomplete",
+      "extracted_entities": {
+        "order_ids": [],
+        "products": [],
+        "phone_provided": false,
+        "address_provided": false
+      },
+      "quality_flags": [
+        "negative_service_experience"
+      ],
+      "extractor": {
+        "mode": "mock_rule_based",
+        "version": "1.0.0"
+      }
+    }
+  ]
+}
